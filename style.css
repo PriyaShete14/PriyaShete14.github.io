@@ -121,3 +121,35 @@
     }
 }
 
+
+    
+/* FINAL HERO BACKGROUND FIX */
+
+.hero-heading {
+    position: relative;
+    width: 100%;
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+
+    background-image: url("./hero-analytics.png");
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: 100% 100%;
+}
+
+.hero-heading h1 {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Smaller screens */
+@media (max-width: 760px) {
+    .hero-heading {
+        min-height: 280px;
+        background-size: cover;
+        background-position: center;
+    }
+}
