@@ -59,3 +59,28 @@
         padding: 25px;
     }
 }
+/*bg*/
+.hero-heading {
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    overflow: hidden;
+}
+
+.hero-heading::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("images/hero-analytics.png");
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: contain;
+    opacity: 0.22;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.hero-heading h1 {
+    position: relative;
+    z-index: 1;
+}
